@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jahnavi Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .bg-green-primary {
+            background-color: #065f46;
+        }
+        .text-green-primary {
+            color: #065f46;
+        }
+        .hover-green-secondary:hover {
+            background-color: #10b981;
+        }
+        .fade-in {
+            animation: fadeIn 1s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        .skill-box {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .skill-box:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .floating-box {
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .nav-link {
+            transition: color 0.3s ease;
+        }
+        .nav-link:hover {
+            color: #10b981;
+        }
+
+        .section {
+            display: none;
+        }
+        .section.active {
+            display: block;
+        }
+
+        .profile-photo {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #10b981;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Navigation -->
+    <nav class="bg-green-primary text-white py-4 shadow-lg">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-between items-center">
+                <div class="text-2xl font-bold">Jahnavi Portfolio</div>
+                <ul class="flex space-x-8">
+                    <li><a href="#home" class="nav-link" onclick="showSection('home')">Home</a></li>
+                    <li><a href="#skills" class="nav-link" onclick="showSection('skills')">Skills</a></li>
+                    <li><a href="#certifications" class="nav-link" onclick="showSection('certifications')">Certifications</a></li>
+                    <li><a href="#contact" class="nav-link" onclick="showSection('contact')">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="section active fade-in">
+        <div class="container mx-auto px-6 py-16">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <h1 class="text-5xl font-bold text-green-primary leading-tight">Hello, I'm Jahnavi Chennam</h1>
+                    <div class="w-16 h-1 bg-green-primary"></div>
+                    <p class="text-xl text-gray-700 leading-relaxed">
+                        As a passionate Computer Science and Engineering student, I thrive on turning complex problems into elegant solutions.
+                        With a keen interest in software development, artificial intelligence, and innovative technologies, I'm eager to contribute my
+                        skills to a dynamic team. My journey has equipped me with a strong foundation in programming, problem-solving, and collaboration,
+                        making me an ideal candidate for entry-level roles in tech. I believe in continuous learning and pushing boundaries to create
+                        meaningful impact through technology.
+                    </p>
+                </div>
+                <div class="text-center">
+                    <img
+                        src="pic.jpg"
+                        alt="Professional portrait of a passionate CSE student ready to make an impact in the tech industry"
+                        class="profile-photo fade-in"
+                    />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section fade-in">
+        <div class="container mx-auto px-6 py-16">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-green-primary mb-4">Technical Skills</h2>
+                <p class="text-xl text-gray-600">A comprehensive view of my programming expertise and tools I wield</p>
+            </div>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="skill-box bg-white p-6 rounded-lg shadow-lg text-center hover:bg-green-50">
+                    <div class="text-6xl mb-4">💻</div>
+                    <h3 class="text-xl font-bold text-green-primary mb-2">Python</h3>
+                    <p class="text-gray-600">Expert in data analysis, problem solving</p>
+                </div>
+                <div class="skill-box bg-white p-6 rounded-lg shadow-lg text-center hover:bg-green-50">
+                    <div class="text-6xl mb-4">⚛️</div>
+                    <h3 class="text-xl font-bold text-green-primary mb-2">web development</h3>
+                    <p class="text-gray-600">Building dynamic websites</p>
+                </div>
+                <div class="skill-box bg-white p-6 rounded-lg shadow-lg text-center hover:bg-green-50">
+                    <div class="text-6xl mb-4">🗄️</div>
+                    <h3 class="text-xl font-bold text-green-primary mb-2">Database</h3>
+                    <p class="text-gray-600">SQL, MongoDB, and scalable data management solutions</p>
+                </div>
+                <div class="skill-box bg-white p-6 rounded-lg shadow-lg text-center hover:bg-green-50">
+                    <div class="text-6xl mb-4">🤖</div>
+                    <h3 class="text-xl font-bold text-green-primary mb-2">DSA</h3>
+                    <p class="text-gray-600">data structures and algorithms </p>
+                </div>
+                <div class="skill-box bg-white p-6 rounded-lg shadow-lg text-center hover:bg-green-50">
+                    <div class="text-6xl mb-4">💻</div>
+                    <h3 class="text-xl font-bold text-green-primary mb-2">Java</h3>
+                    <p class="text-gray-600">core concepts</p>
+                </div>
+                <div class="skill-box bg-white p-6 rounded-lg shadow-lg text-center hover:bg-green-50">
+                    <div class="text-6xl mb-4">💻</div>
+                    <h3 class="text-xl font-bold text-green-primary mb-2">C</h3>
+                    <p class="text-gray-600">expertise in basic problem solving</p>
+                </div>
+                <div class="skill-box bg-white p-6 rounded-lg shadow-lg text-center hover:bg-green-50">
+                    <div class="text-6xl mb-4">💻</div>
+                    <h3 class="text-xl font-bold text-green-primary mb-2">C++</h3>
+                    <p class="text-gray-600">expertise in basic problem solving</p>
+                </div>
+                <div class="skill-box bg-white p-6 rounded-lg shadow-lg text-center hover:bg-green-50">
+                    <div class="text-6xl mb-4">🚀</div>
+                    <h3 class="text-xl font-bold text-green-primary mb-2">excel</h3>
+                    <p class="text-gray-600">data cleaning and analysis</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section fade-in">
+        <div class="container mx-auto px-6 py-16">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-green-primary mb-4">Certifications</h2>
+                <p class="text-xl text-gray-600">Professional achievements that validate my expertise</p>
+            </div>
+            <div class="space-y-6">
+                <div class="floating-box bg-gradient-to-r from-green-400 to-blue-500 text-white p-8 rounded-lg shadow-xl text-center">
+                    <h3 class="text-2xl font-bold mb-2">MERN Stack Development</h3>
+                    <p class="text-lg">Internship Certificate by Smart Internz</p>
+                    <div class="text-sm mt-2"></div>
+                </div>
+                <div class="floating-box bg-gradient-to-r from-blue-500 to-purple-600 text-white p-8 rounded-lg shadow-xl text-center">
+                    <h3 class="text-2xl font-bold mb-2">Java Full Stack Web Development</h3>
+                    <p class="text-lg">Course and Internship certificate by Q Edge Technologies</p>
+                    <div class="text-sm mt-2"></div>
+                </div>
+                <div class="floating-box bg-gradient-to-r from-purple-600 to-red-500 text-white p-8 rounded-lg shadow-xl text-center">
+                    <h3 class="text-2xl font-bold mb-2">Google Android Development</h3>
+                    <p class="text-lg">Virtual Internship by Eduskills</p>
+                    <div class="text-sm mt-2"></div>
+                </div>
+                <div class="floating-box bg-gradient-to-r from-red-500 to-yellow-500 text-white p-8 rounded-lg shadow-xl text-center">
+                    <h3 class="text-2xl font-bold mb-2">Salesforce Developer</h3>
+                    <p class="text-lg">Virtual Internship by Smart Internz</p>
+                    <div class="text-sm mt-2"></div>
+                </div>
+                <div class="floating-box bg-gradient-to-r from-yellow-500 to-orange-500 text-white p-8 rounded-lg shadow-xl text-center">
+                    <h3 class="text-2xl font-bold mb-2">Joy of computing using Python</h3>
+                    <p class="text-lg">Certified by NPTEL</p>
+                    <div class="text-sm mt-2"></div>
+                </div>
+                <div class="floating-box bg-gradient-to-r from-orange-500 to-pink-500 text-white p-8 rounded-lg shadow-xl text-center">
+                    <h3 class="text-2xl font-bold mb-2">Soft Skills</h3>
+                    <p class="text-lg">Certified by NPTEL</p>
+                    <div class="text-sm mt-2"></div>
+                </div>
+                <div class="floating-box bg-gradient-to-r from-pink-500 to-green-400 text-white p-8 rounded-lg shadow-xl text-center">
+                    <h3 class="text-2xl font-bold mb-2">Networking Essentials</h3>
+                    <p class="text-lg">Certified by CISCO Networking Academy</p>
+                    <div class="text-sm mt-2"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section fade-in">
+        <div class="container mx-auto px-6 py-16 max-w-md">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-green-primary mb-4">Contact</h2>
+                <p class="text-xl text-gray-600">Feel free to reach out to me via the following:</p>
+            </div>
+            <div class="bg-white p-8 rounded-lg shadow-xl space-y-6 text-center text-gray-800">
+                <div>
+                    <strong>Mobile:</strong> <a href="tel:+1234567890" class="text-green-primary hover:underline">+91 9391545519</a>
+                </div>
+                <div>
+                    <strong>Email:</strong> <a href="mailto:jahnavichennam2502@gmail.com" class="text-green-primary hover:underline">jahnavichennam2502@gmail.com</a>
+                </div>
+                <div>
+                    <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/jahnavi-chennam-0906a7296" target="_blank" rel="noopener" class="text-green-primary hover:underline">https://www.linkedin.com/in/jahnavi-chennam-0906a7296</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Navigation functionality
+        function showSection(sectionId) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.section');
+            sections.forEach((section) => section.classList.remove('active'));
+
+            // Show selected section
+            const targetSection = document.getElementById(sectionId);
+            targetSection.classList.add('active');
+
+            // Update URL without refreshing
+            window.history.pushState({}, '', `#${sectionId}`);
+        }
+
+        // Handle browser back/forward buttons
+        window.addEventListener('popstate', function () {
+            const hash = window.location.hash.substring(1);
+            if (hash) {
+                showSection(hash);
+            } else {
+                showSection('home');
+            }
+        });
+
+        // Add smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href').substring(1);
+                if (targetId) {
+                    showSection(targetId);
+                }
+            });
+        });
+
+        // Add fade-in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px',
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const fadeElements = document.querySelectorAll('.fade-in');
+            fadeElements.forEach((el) => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(20px)';
+                el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(el);
+            });
+
+            // Check for hash in URL on page load
+            const hash = window.location.hash.substring(1);
+            if (hash) {
+                showSection(hash);
+            }
+        });
+    </script>
+</body>
+</html>
